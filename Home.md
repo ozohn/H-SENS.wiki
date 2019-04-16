@@ -1,1 +1,1 @@
-Welcome to the H-SENS wiki!
+H-Sens 페이지에 대해 팀원들과 회의한 목록을 저장해두는 Wiki입니다.
